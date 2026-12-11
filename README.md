@@ -4,12 +4,12 @@ A collection of sanitized threat-hunting queries and structured Tier 1 Security 
 
 ---
 
-## 🎯 Purpose
+## Purpose
 Modern SOC operations require fast, repeatable triage methodologies to separate benign administrative activity from genuine security threats while minimizing alert fatigue. This repository documents practical investigation checklists and Unified Data Model (UDM) hunting logic.
 
 ---
 
-## 🔍 Sample Google SecOps (Chronicle SIEM) UDM Hunting Queries
+## Sample Google SecOps (Chronicle SIEM) UDM Hunting Queries
 
 ### 1. Suspicious Process Execution via Script Interpreters / LOLBins
 Detects endpoints spawning encoded PowerShell or shadow-copy deletion utilities (`vssadmin`, `wbadmin`) commonly associated with ransomware staging and defense evasion.
@@ -41,7 +41,7 @@ AND target.file.full_path = /\.(img|iso|vhd|vhdx)$/ nocase
 
 ---
 
-## 📋 Tier 1 SOC Alert Triage Workflow (SOP)
+## Tier 1 SOC Alert Triage Workflow (SOP)
 
 1. **Initial Alert Validation:**
    - Review alert severity, MITRE ATT&CK tactic/technique mapping, and affected asset criticality.
