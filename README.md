@@ -4,11 +4,6 @@ A collection of sanitized threat-hunting queries and structured Tier 1 Security 
 
 ---
 
-## Purpose
-Modern SOC operations require fast, repeatable triage methodologies to separate benign administrative activity from genuine security threats while minimizing alert fatigue. This repository documents practical investigation checklists and Unified Data Model (UDM) hunting logic.
-
----
-
 ## Sample Google SecOps (Chronicle SIEM) UDM Hunting Queries
 
 ### 1. Suspicious Process Execution via Script Interpreters / LOLBins
